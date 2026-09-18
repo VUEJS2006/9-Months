@@ -1,9 +1,9 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import date3 from "../assets/d-3.jpg";
-import date4 from "../assets/d-4.jpg";
-import date5 from "../assets/d-5.jpg";
-import date6 from "../assets/d-6.jpg";
+import date1 from "../assets/t-1.jpg";
+import date2 from "../assets/t-2.jpg";
+import date3 from "../assets/t-3.jpg";
+import date4 from "../assets/t-4.jpg";
 
 const Gallery = () => {
     const navigate = useNavigate();
@@ -11,28 +11,28 @@ const Gallery = () => {
     // စာနဲ့ပုံကို တွဲလျက် Compact ဖြစ်အောင် စုစည်းလိုက်တဲ့ Data Structure
     const galleryItems = [
         { 
-            title: 'Photo Booth Date', 
-            desc: 'ချစ်စရာ ပုံလေးတွေ တူတူသွားရိုက်ကြတာလေး', 
+            title: 'Breakfast', 
+            desc: 'တူတူ မနက်စာ စားတာလေးပေါ့', 
+            url: date1, 
+            caption: 'Morning Date' 
+        },
+        { 
+            title: 'Zoo Date', 
+            desc: 'zoo First Time တူတူသွားတာလေး', 
+            url: date2, 
+            caption: 'Zoo Date' 
+        },
+        { 
+            title: 'First Date', 
+            desc: 'first date movie တူတူကြည့်တာလေး', 
             url: date3, 
-            caption: 'ပင်လယ် ဓားပြချစ်သူတွေ‌ပေါ့' 
+            caption: 'Cenima Date' 
         },
         { 
-            title: 'Pagoda Date', 
-            desc: 'မောင့်ဘဝမှာ ပထမဆုံး အကြိမ်ဘုရား တူတူဖူးတာလေး', 
+            title: 'Photobooth Date', 
+            desc: 'မရိုက်တတ် ရိုက်တတ်နဲ့ ', 
             url: date4, 
-            caption: 'first pagoda date with my ma am' 
-        },
-        { 
-            title: 'Jo Jo Date', 
-            desc: 'jo jo ကို 12/ နဲ့ 1/ တူတူပေါင်းစားဖြစ်တာလေး', 
-            url: date5, 
-            caption: 'food date ‌လေးပေါ့' 
-        },
-        { 
-            title: 'Thingyan Date', 
-            desc: 'မြန်မာ့ ရိုးရာ Thingyan ပွဲ အတတ်နေ့ Sule မှာ Dateခဲ့တာလေး', 
-            url: date6, 
-            caption: 'ဒါကလည်း မောင်ရဲ့ first time လေးပေါ့' 
+            caption: 'Photo Date' 
         },
     ];
 
